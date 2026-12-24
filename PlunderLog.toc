@@ -1,0 +1,36 @@
+## Interface: 16001
+## Title: |cffe8b04cPlunder|rLog
+## Notes: Lightweight, real-time mob-farming tracker: log your loot, measure drop rates and track session efficiency.
+## Author: Belorelian
+## Version: 1.11.1
+## OptionalDeps: Auctionator
+## IconTexture: Interface\Icons\INV_Misc_Coin_02
+## AddonCompartmentFunc: PlunderLog_OnAddonCompartmentClick
+## AddonCompartmentFuncOnEnter: PlunderLog_OnAddonCompartmentEnter
+## AddonCompartmentFuncOnLeave: PlunderLog_OnAddonCompartmentLeave
+## SavedVariables: PlunderLogDB
+
+Data\Items.lua
+Data\Creatures.lua
+Data\LootDirect.lua
+Data\LootRef.lua
+Data\Zones.lua
+Data\Spawns.lua
+Data\ForeverDelta.lua
+Data\ForeverNew.lua
+Data\ForeverRates.lua
+Data\DataInfo.lua
+Data\Database.lua
+
+Core.lua
+Widgets.lua
+MainWindow.lua
+Lists.lua
+History.lua
+Pages.lua
+Tracker.lua
+Minimap.lua
+Alert.lua
+Map.lua
+OptionsPanel.lua
+Tutorial.lua

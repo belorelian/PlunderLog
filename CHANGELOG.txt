@@ -1,0 +1,217 @@
+PlunderLog - patch notes
+by Belorelian <Order of the Lightforged>
+
+1.11.1
+- Quest items: when the loot that completes your quest objective drops (say 10/10 Crude Flint),
+  you get the big celebration window: "Quest items complete!", "All 10 collected!", the quest
+  name, and what the lot is worth. Also for common drops, which otherwise get the small popup.
+  Quests that were already complete when you log in don't celebrate again.
+
+1.11.0
+- Quest items: when a quest in your log asks for the tracked item ("Crude Flint: 2/10"), the
+  tracker shows your quest progress instead of the luck meter: 2/10, the quest name, a bar with
+  a notch per item, and "8 more to go - about 10 more kills". When it's complete you get a line
+  in chat. Finish or abandon the quest and the luck meter comes back.
+- Fixed: "half have it by 0" on very common drops (it now says 1).
+- Fixed: the monster name under the big number no longer runs into "of kills drop it"
+  (long lines end in "...").
+
+1.10.8
+- Hunt ledger: for every tracked item PlunderLog now keeps everything you put into getting it -
+  time farmed (session clock running while it's tracked), kills of the monsters that drop it,
+  sessions, and the gold and loot value you made meanwhile. Kept apart from History, so deleting
+  a session doesn't erase your hunt. Items you already track start from what History knows.
+- The "Your hunt" strip in the celebration now shows for drops of 5% or lower (was 1%), with the
+  numbers since your last one, how many days it took, and all-time totals in chat for repeat drops.
+- /plog hunt shows your hunt so far for the item in the tracker.
+
+1.10.7
+- Tracker tabs can be closed: hover an item tab for a small X, or right-click it. Closing stops
+  tracking that item (its part of the session is saved to History); your session keeps running.
+- When an item stops being tracked its tab goes away (and the tabs disappear when only the
+  session is left).
+
+1.10.6
+- End just one tracked item while your general farming session keeps going: "End session" now
+  offers "End only <item>" (for the item picked in the tracker's tabs). Its part is saved to
+  History as a session of its own and it stops being tracked; everything else keeps running.
+
+1.10.5
+- Common tracked items (30% drop chance or more) no longer get the big celebration window.
+  They get a small gold popup instead ("Tracked item looted", kills it took, how many this
+  session, your goal) and a coin sound. Rarer items keep the full moment.
+
+1.10.4
+- Tracker: the "half have it by" and "9 in 10 by" labels under the luck meter no longer overlap
+  (they make room for each other, or become one line when space is tight).
+- Very common drops show how often they drop ("80% of kills") instead of "1 in 1".
+- Once an item has dropped for you, the luck meter counts kills since your last one (with your
+  total kills underneath), so it no longer turns fully red on items you keep getting.
+
+1.10.3
+- "Valuable loot" now scales with your level (new setting "By level", the default):
+  level 1-9: 1s, 10-19: 3s, 20-29: 7s, 30-39: 12s, 40-49: 20s, 50-54: 35s, 55-59: 50s, 60: 1g.
+  The fixed amounts (20s, 1g) and Off are still there in Settings.
+
+1.10.2
+- Fixed: in groups PlunderLog could cause the game's "Your AddOns are experiencing a large number
+  of errors" warning. Values the game hides from addons during combat are now skipped safely.
+- Any error inside PlunderLog is now caught and shown once in chat, never as a flood of errors.
+  /plog errors lists what went wrong (handy for bug reports).
+- If group kill watching keeps failing, it switches itself off; kills from looting still count.
+
+1.10.1
+- Better kill counting in groups, for monsters a groupmate kills and loots:
+  - in a dungeon, any corpse of your group's kills counts as soon as PlunderLog sees it
+    (your target, mouseover, your group's targets);
+  - "X dies, you gain N experience" now counts too, for monsters nobody had targeted;
+  - it also watches your target's target and your group's pets' targets.
+- Kills are remembered through a /reload, so the same corpse is never counted twice.
+- /plog killdebug shows each counted kill in chat, with how it was noticed.
+
+1.10.0
+- "Save session" is now "End session": save it and start a new one, save it and stop, or delete it
+  without saving. Deleting asks first; your lifetime kill counts are kept.
+- History: every session has a red X to delete it (right-click still works too). The X on the
+  running session ("Now") throws that one away.
+
+1.9.9
+- /plog welcome shows the welcome window again (it normally only appears on your very first login).
+- If the tour can't start, PlunderLog now tells you why instead of doing nothing (usually: the game
+  needs a full restart after an update that adds new files).
+
+1.9.8
+- Groups and dungeons: kills now count even when someone else loots the corpse. PlunderLog watches
+  the monsters it can see (your target, nameplates, your group's targets) and counts the ones your
+  group kills. Corpses you loot yourself are never counted twice.
+- Loot you win with Need or Greed, or get from the master looter, now counts for your session.
+- Your share of the coins someone else looted now counts as session gold.
+- Solo: monsters you kill but don't loot (no loot on them) now count as kills too.
+
+1.9.7
+- Each character now has its own kills, tracked items, sessions, history, bookmarks and goals.
+  Switching characters no longer shows another character's farming.
+- Settings, window positions and what PlunderLog has learnt about monsters and loot stay shared
+  between your characters.
+- Upgrading: your earlier data was shared by all characters, so the first time you log in on each
+  character PlunderLog asks if it belongs to that one. Say yes on the right character; the others
+  start fresh. Changed your mind? /plog olddata asks again.
+
+1.9.6
+- New players get a welcome window the first time they log in, with a short beginner tour.
+- The tour walks you through finding an item, who drops it, tracking, the tracker window,
+  sessions, kill counts, general farming and the loot celebrations, highlighting each part as it goes.
+- See it again any time: "Take the tour" on the About tab, in Options > AddOns > PlunderLog, or /plog tour.
+
+1.9.5
+- PlunderLog's own Nice Loot popups only show while you're farming with it: an item tracked or a
+  session running. For everyday play, use the standalone Nice Loot! addon.
+- "Should it have dropped by now?" is now a ladder of nine steps, from "Just getting started" to
+  "Statistically remarkable", with some encouragement (and jokes) along the way.
+- Smoother, prettier luck meter: the colours flow from yellow to green to red, with a soft gloss.
+- Resize the tracker by dragging the grip in its bottom-right corner.
+- PlunderLog has its own page in the game's Options > AddOns list, an icon in the AddOns list, and an
+  entry in the minimap's AddOns button.
+- Session tab: - and + buttons are back for both session and lifetime kills (each changes only its own number).
+- Categories with no items (like Gems) are no longer shown.
+
+1.9.4
+- Works with the new standalone Nice Loot! addon: when it's installed, it shows the nice-loot popups
+  and PlunderLog doesn't, so you never get two. Your tracked item still gets PlunderLog's celebration.
+
+1.9.3
+- Easier to read banner text on the tracked-item popup: dark lettering in WoW's standard font.
+
+1.9.2
+- New high-resolution ribbon and corner gems on the tracked-item popup, with WoW's own storybook font.
+
+1.9.1
+- Rare drops (1% or lower): the popup now shows "Your hunt" - all the time you farmed it, kills,
+  sessions and the gold you earned along the way. Also in chat.
+- /plog chime now previews the valuable-loot popup too.
+
+1.9.0
+- Tracked-item popup: smaller, with a sharper item icon, and plain facts instead of cheers -
+  "Dropped after 23 kills" and "Faster than 97% of players" (or "It took longer than for 80% of players").
+
+1.8.9
+- A festive new popup for your tracked item: a ribbon with a cheer, the item on a turning sunburst,
+  sparkles and confetti.
+- Only the level-up ding plays (no stopwatch chime), and no extra message across the middle of the screen.
+
+1.8.8
+- Bigger loot popups for valuable, green, blue and epic loot: larger window, icon and text.
+
+1.8.7
+- Luck meter colours change right at the marks: yellow until "half have it", green until "9 in 10",
+  red after that.
+
+1.8.6
+- Luck meter colours: yellow until half of players have the item, fading to green by "9 in 10",
+  then fading to red after that.
+
+1.8.5
+- Clearer labels in the tracker: "Loot / hour" and "Time per drop".
+
+1.8.4
+- Luck meter in plainer words: "758 kills so far" with the monster's name, "1 in 894 kills drop it,
+  on average", and "half have it by 619" / "9 in 10 by 2,057" under the bar.
+- The labels under the bar are no longer cut off.
+
+1.8.3
+- New luck meter in the tracker: your all-time kills on the curve of how long it takes players to
+  get the item. Replaces "kills since the last drop", which only counted from when you started tracking.
+- New "Time per drop": how long one drop takes on average at your current pace. Kills / hour added.
+
+1.8.2
+- General farming sessions: "Start general farming" on the Find item page, or /plog farm. The tracker
+  shows your whole farm (kills, loot, gold per hour) and your best find of the session.
+- With items tracked during a general session, a coin tab on the tracker switches back to the overview.
+- Popup for valuable loot: anything worth 20 silver or more (auction price where known) gets a small
+  "Valuable loot!" popup with a coin sound. Settings: 20s+, 1g+, 5g+ or Off.
+
+1.8.1
+- Tracker redesign: one big number up top, the stats in two striped columns, the
+  "should it have dropped by now?" strip at the bottom.
+- Tracker buttons reordered: Home, Session, Pause/Resume.
+
+1.8.0
+- The map no longer sets a waypoint by itself. Click a numbered area if you want one there.
+
+1.7.9
+- Tracker redesign with a "Should it have dropped by now?" verdict: too early, any kill now,
+  it's due, unlucky, very unlucky - or lucky / on average once you've looted it.
+
+1.7.8
+- Spawn areas: spawn points are grouped into numbered, outlined areas on the map (1 = busiest).
+  Click a number to put your waypoint there.
+
+1.7.7
+- Small popup for green, blue and epic loot, glowing in the item's colour with its value.
+  Setting: "Small popup for that loot too". Preview with /plog chime.
+- Classic spawn points and the spots where WoW Forever players kill a monster are shown together.
+
+1.7.6
+- Map pins are drawn without image files, so they always show.
+
+1.7.5
+- Map pins can be cleared with the bar at the top of the map, shift-click or /plog clearmap
+  (works with map addons such as OpenMap that use right-click themselves).
+- Odds this session and all-time in the tracker.
+
+1.7.2 - 1.7.4
+- Spawn point placement rewritten and checked against your own position on the map.
+- Pins redrawn reliably on zone and zoom changes; the chat line says how many were drawn.
+- /plog mapdebug for troubleshooting.
+
+1.7.1
+- Home button on the tracker. Clicking "Find item" again goes back to the start page.
+
+1.7.0
+- Track up to 8 items at once. Every kill counts for each tracked item that monster can drop.
+- Icon tabs on the tracker to switch items (only when 2 or more are tracked).
+- New "Tracked" and "Bookmarks" tabs, and a Bookmark button on every item.
+- Click a monster to see its spawn points on the world map.
+- Paused sessions stay saved through logouts; a running session resumes only on the same character.
+- Clearer tip: shift-click any item icon to link it in chat.
+- Bug fixes.

@@ -1,0 +1,12 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/">
+    <!-- PlunderLog: one spawn point on the world map (see Map.lua) -->
+    <Frame name="PlunderLogSpawnPinTemplate" mixin="PlunderLogSpawnPinMixin" virtual="true">
+        <Size x="14" y="14"/>
+        <Scripts>
+            <OnLoad method="OnLoad"/>
+            <OnEnter method="OnMouseEnter"/>
+            <OnLeave method="OnMouseLeave"/>
+            <OnMouseUp method="OnPinClick"/>
+        </Scripts>
+    </Frame>
+</Ui>
